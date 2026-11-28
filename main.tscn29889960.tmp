@@ -1,0 +1,209 @@
+[gd_scene format=3 uid="uid://c5cjxyrwicygj"]
+
+[ext_resource type="Script" uid="uid://t6f6prnsk66g" path="res://player.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cebxwn2axomvp" path="res://main_hall.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://d1yi78s0m6cv5" path="res://Rooms.tscn" id="3_1bvp3"]
+[ext_resource type="Script" uid="uid://dfsr5ipdg4t1d" path="res://static_body_3d.gd" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://vsbi4bjwel1t" path="res://Object/psx_hospital_door__low_poly_medical_room_door.glb" id="5_7mycd"]
+[ext_resource type="Script" uid="uid://bti25ijgli4kj" path="res://key.gd" id="6_7mycd"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ig7tw"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_0xm2m"]
+sky_material = SubResource("ProceduralSkyMaterial_ig7tw")
+
+[sub_resource type="Environment" id="Environment_h2yge"]
+background_mode = 2
+sky = SubResource("Sky_0xm2m")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_m11k1"]
+height = 1.3
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_272bh"]
+data = PackedVector3Array(-0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m11k1"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_5vw27"]
+data = PackedVector3Array(-0.91899997, 2.5017, 0.8516, -0.91899997, 2.6051, -1.1484, -0.91899997, 2.6051, 0.8516, -0.91899997, 2.5017, 0.8516, -0.91899997, 2.5017, -1.1484, -0.91899997, 2.6051, -1.1484, -0.91899997, 0, 0.8516, -0.91899997, 2.5017, -1.1484, -0.91899997, 2.5017, 0.8516, -0.91899997, 0, 0.8516, -0.91899997, 0, -1.1484, -0.91899997, 2.5017, -1.1484, 0.87869996, 2.5017, -1.1484, 1.0194, 2.6051, -1.1484, 0.87869996, 2.6051, -1.1484, 0.87869996, 2.5017, -1.1484, 1.0194, 2.5017, -1.1484, 1.0194, 2.6051, -1.1484, -0.77879995, 2.5017, -1.1484, 0.87869996, 2.5017, -1.1484, 0.87869996, 2.6051, -1.1484, -0.77879995, 2.5017, -1.1484, 0.87869996, 2.6051, -1.1484, -0.77879995, 2.6051, -1.1484, -0.91899997, 2.5017, -1.1484, -0.77879995, 2.5017, -1.1484, -0.77879995, 2.6051, -1.1484, -0.91899997, 2.5017, -1.1484, -0.77879995, 2.6051, -1.1484, -0.91899997, 2.6051, -1.1484, 1.0194, 2.5017, -1.1484, 1.0194, 2.6051, 0.8516, 1.0194, 2.6051, -1.1484, 1.0194, 2.5017, -1.1484, 1.0194, 2.5017, 0.8516, 1.0194, 2.6051, 0.8516, 1.0194, 0, -1.1484, 1.0194, 2.5017, 0.8516, 1.0194, 2.5017, -1.1484, 1.0194, 0, -1.1484, 1.0194, 0, 0.8516, 1.0194, 2.5017, 0.8516, -0.77879995, 2.5017, 0.8516, -0.91899997, 2.6051, 0.8516, -0.77879995, 2.6051, 0.8516, -0.77879995, 2.5017, 0.8516, -0.91899997, 2.5017, 0.8516, -0.91899997, 2.6051, 0.8516, -0.77879995, 0, 0.8516, -0.91899997, 2.5017, 0.8516, -0.77879995, 2.5017, 0.8516, -0.77879995, 0, 0.8516, -0.91899997, 0, 0.8516, -0.91899997, 2.5017, 0.8516, 0.87869996, 0, 0.8516, -0.77879995, 0, 0.8516, -0.77879995, 2.5017, 0.8516, 0.87869996, 2.5017, 0.8516, -0.77879995, 2.5017, 0.8516, -0.77879995, 2.6051, 0.8516, 0.87869996, 0, 0.8516, -0.77879995, 2.5017, 0.8516, 0.87869996, 2.5017, 0.8516, 1.0194, 0, 0.8516, 0.87869996, 0, 0.8516, 0.87869996, 2.5017, 0.8516, 0.87869996, 2.5017, 0.8516, -0.77879995, 2.6051, 0.8516, 0.87869996, 2.6051, 0.8516, 1.0194, 0, 0.8516, 0.87869996, 2.5017, 0.8516, 1.0194, 2.5017, 0.8516, 1.0194, 2.5017, 0.8516, 0.87869996, 2.5017, 0.8516, 0.87869996, 2.6051, 0.8516, 1.0194, 2.5017, 0.8516, 0.87869996, 2.6051, 0.8516, 1.0194, 2.6051, 0.8516, 0.87869996, 0, -1.1484, 1.0194, 0, 0.8516, 1.0194, 0, -1.1484, 0.87869996, 0, -1.1484, 0.87869996, 0, 0.8516, 1.0194, 0, 0.8516, -0.77879995, 2.6051, -1.1484, -0.91899997, 2.6051, 0.8516, -0.91899997, 2.6051, -1.1484, -0.77879995, 2.6051, -1.1484, -0.77879995, 2.6051, 0.8516, -0.91899997, 2.6051, 0.8516, 0.87869996, 2.6051, -1.1484, -0.77879995, 2.6051, 0.8516, -0.77879995, 2.6051, -1.1484, 0.87869996, 2.6051, -1.1484, 0.87869996, 2.6051, 0.8516, -0.77879995, 2.6051, 0.8516, 1.0194, 2.6051, -1.1484, 0.87869996, 2.6051, 0.8516, 0.87869996, 2.6051, -1.1484, 1.0194, 2.6051, -1.1484, 1.0194, 2.6051, 0.8516, 0.87869996, 2.6051, 0.8516, -0.91899997, 0, -1.1484, -0.77879995, 0, 0.8516, -0.77879995, 0, -1.1484, -0.91899997, 0, -1.1484, -0.91899997, 0, 0.8516, -0.77879995, 0, 0.8516, -0.91899997, 0, -1.1484, -0.77879995, 2.5017, -1.1484, -0.91899997, 2.5017, -1.1484, -0.91899997, 0, -1.1484, -0.77879995, 0, -1.1484, -0.77879995, 2.5017, -1.1484, -0.77879995, 2.5017, -1.1484, 0.87869996, 2.5017, -0.156, 0.87869996, 2.5017, -1.1484, -0.77879995, 2.5017, -1.1484, -0.77879995, 2.5017, -0.156, 0.87869996, 2.5017, -0.156, 0.87869996, 0, -1.1484, 1.0194, 2.5017, -1.1484, 0.87869996, 2.5017, -1.1484, 0.87869996, 0, -1.1484, 1.0194, 0, -1.1484, 1.0194, 2.5017, -1.1484, -0.77879995, 0, -0.156, 0.87869996, 2.5017, -0.156, -0.77879995, 2.5017, -0.156, -0.77879995, 0, -0.156, 0.87869996, 0, -0.156, 0.87869996, 2.5017, -0.156, 0.87869996, 2.5017, -1.1484, 0.87869996, 0, -0.156, 0.87869996, 0, -1.1484, 0.87869996, 2.5017, -1.1484, 0.87869996, 2.5017, -0.156, 0.87869996, 0, -0.156, -0.77879995, 0, -1.1484, -0.77879995, 2.5017, -0.156, -0.77879995, 2.5017, -1.1484, -0.77879995, 0, -1.1484, -0.77879995, 0, -0.156, -0.77879995, 2.5017, -0.156, -0.77879995, 0, -0.156, 0.87869996, 0, 0.8516, 0.87869996, 0, -0.156, -0.77879995, 0, -0.156, -0.77879995, 0, 0.8516, 0.87869996, 0, 0.8516)
+
+[node name="Main" type="Node3D" unique_id=943209880]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1308647475]
+environment = SubResource("Environment_h2yge")
+
+[node name="Level_0" type="Node3D" parent="." unique_id=2037407374]
+visible = false
+
+[node name="Floor" type="CSGBox3D" parent="Level_0" unique_id=304361318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+use_collision = true
+size = Vector3(100, 1, 100)
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=592664039]
+script = ExtResource("1_ig7tw")
+
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=1912495367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.30985117, 0)
+
+[node name="RayCast3D" type="RayCast3D" parent="Player/Camera3D" unique_id=1647440450]
+target_position = Vector3(0, 0, -2.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1789587631]
+shape = SubResource("CapsuleShape3D_m11k1")
+
+[node name="Main_Hall" parent="." unique_id=2082534395 instance=ExtResource("2_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+
+[node name="Rooms" parent="." unique_id=1539739524 instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 9.6)
+
+[node name="Door_cut" type="CSGBox3D" parent="Rooms/CSGCombiner3D" parent_id_path=PackedInt32Array(1539739524, 1200833372) index="5" unique_id=1752705379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, -3.5)
+operation = 2
+size = Vector3(1.5, 2, 1)
+
+[node name="Rooms2" parent="." unique_id=717872383 instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -9.6)
+
+[node name="Door_cut2" type="CSGBox3D" parent="Rooms2/CSGCombiner3D" parent_id_path=PackedInt32Array(717872383, 1200833372) index="5" unique_id=464624044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 3.5)
+operation = 2
+size = Vector3(1.5, 2, 1)
+
+[node name="Rooms3" parent="." unique_id=628476195 instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.1, -1, 0)
+
+[node name="Door_cut3" type="CSGBox3D" parent="Rooms3/CSGCombiner3D" parent_id_path=PackedInt32Array(628476195, 1200833372) index="5" unique_id=1086088819]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5, 1.1, 0)
+operation = 2
+size = Vector3(1.5, 2, 1)
+
+[node name="Rooms4" parent="." unique_id=606032443 instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.1, -1, 0)
+
+[node name="Door_cut4" type="CSGBox3D" parent="Rooms4/CSGCombiner3D" parent_id_path=PackedInt32Array(606032443, 1200833372) index="5" unique_id=1757571717]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 1.1, 0)
+operation = 2
+size = Vector3(1.5, 2, 1)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=247591394]
+omni_range = 2.278
+omni_attenuation = -1.593
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=337953747]
+
+[node name="InteractionLabel" type="Label" parent="HUD" unique_id=820724343]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -37.0
+offset_top = -161.0
+offset_right = 37.0
+offset_bottom = -129.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="เป้ากลางจอ" type="Label" parent="HUD" unique_id=658365898]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "⊙"
+horizontal_alignment = 1
+
+[node name="Object" type="Node3D" parent="." unique_id=529122535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9, 0)
+
+[node name="Key" type="Node3D" parent="Object" unique_id=514897235]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Object/Key" unique_id=248297627 groups=["Interactable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1272135, 0.38490772, 2.191891)
+script = ExtResource("6_7mycd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Key/StaticBody3D" unique_id=412902924]
+shape = SubResource("ConcavePolygonShape3D_272bh")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Object/Key/StaticBody3D" unique_id=1582628013]
+mesh = SubResource("BoxMesh_m11k1")
+
+[node name="Door" parent="Object" unique_id=310859466 instance=ExtResource("5_7mycd")]
+transform = Transform3D(0.80669916, 0, 0, 0, 0.6379368, 0, 0, 0, 1, 0, -0.100000024, 6)
+
+[node name="Door_0" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(310859466, 480261597) index="0" unique_id=1291050365]
+transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
+
+[node name="Object_4" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=629879595 groups=["Interactable"]]
+script = ExtResource("4_1bvp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4/StaticBody3D" unique_id=1310969554]
+shape = SubResource("ConcavePolygonShape3D_5vw27")
+
+[node name="Door2" parent="Object" unique_id=481041176 instance=ExtResource("5_7mycd")]
+transform = Transform3D(-0.80669916, 0, -8.742278e-08, 0, 0.6379368, 0, 7.052388e-08, 0, -1, 0, -0.1, -6)
+
+[node name="Door_0" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(481041176, 480261597) index="0" unique_id=1291050365]
+transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
+
+[node name="Object_4" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=1223908833 groups=["Interactable"]]
+script = ExtResource("4_1bvp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4/StaticBody3D" unique_id=1606673951]
+shape = SubResource("ConcavePolygonShape3D_5vw27")
+
+[node name="Door3" parent="Object" unique_id=1490627247 instance=ExtResource("5_7mycd")]
+transform = Transform3D(-3.526194e-08, 0, 1, 0, 0.6379368, 0, -0.80669916, 0, -4.371139e-08, 6, 0, 0)
+
+[node name="Door_0" parent="Object/Door3/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1490627247, 480261597) index="0" unique_id=1291050365]
+transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
+
+[node name="Object_4" parent="Object/Door3/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Object/Door3/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=216386482 groups=["Interactable"]]
+script = ExtResource("4_1bvp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Door3/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4/StaticBody3D" unique_id=1563585562]
+shape = SubResource("ConcavePolygonShape3D_5vw27")
+
+[node name="Door4" parent="Object" unique_id=1166884396 instance=ExtResource("5_7mycd")]
+transform = Transform3D(-3.526194e-08, 0, -1, 0, 0.6379368, 0, 0.80669916, 0, -4.371139e-08, -6, 0, 0)
+
+[node name="Door_0" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1166884396, 480261597) index="0" unique_id=1291050365]
+transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
+
+[node name="Object_4" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=1544384083 groups=["Interactable"]]
+script = ExtResource("4_1bvp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4/StaticBody3D" unique_id=1007650345]
+shape = SubResource("ConcavePolygonShape3D_5vw27")
+
+[editable path="Rooms"]
+[editable path="Rooms2"]
+[editable path="Rooms3"]
+[editable path="Rooms4"]
+[editable path="Object/Door"]
+[editable path="Object/Door2"]
+[editable path="Object/Door3"]
+[editable path="Object/Door4"]

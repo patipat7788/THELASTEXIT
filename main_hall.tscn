@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://cebxwn2axomvp"]
+
+[ext_resource type="Texture2D" uid="uid://bphicjunxch2y" path="res://texture/Horror_Floor_14-128x128.png" id="1_qnqxc"]
+[ext_resource type="Texture2D" uid="uid://c2x6drek0r73o" path="res://texture/Horror_Wall_09-128x128.png" id="2_pvl7s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2yge"]
+albedo_texture = ExtResource("1_qnqxc")
+metallic = 0.87
+uv1_scale = Vector3(2.86, 2.86, 2.86)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fkmqu"]
+albedo_texture = ExtResource("2_pvl7s")
+metallic = 0.43
+uv1_scale = Vector3(0.33, 0.33, 0.33)
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yb4kd"]
+albedo_texture = ExtResource("2_pvl7s")
+metallic = 0.45
+uv1_scale = Vector3(0.33, 0.33, 0.33)
+uv1_offset = Vector3(-1.635, 0, 0)
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_57jbk"]
+albedo_texture = ExtResource("2_pvl7s")
+uv1_scale = Vector3(0.315, 0.315, 0.315)
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5w00u"]
+albedo_texture = ExtResource("2_pvl7s")
+metallic = 0.4
+uv1_scale = Vector3(0.335, 0.335, 0.335)
+uv1_triplanar = true
+
+[node name="Main_Hall" type="Node3D" unique_id=2082534395]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=2146855483]
+use_collision = true
+
+[node name="Floor" type="CSGBox3D" parent="CSGCombiner3D" unique_id=457973026]
+size = Vector3(12, 0.2, 12)
+material = SubResource("StandardMaterial3D_h2yge")
+
+[node name="Floor2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=2109548057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+size = Vector3(12, 0.2, 12)
+material = SubResource("StandardMaterial3D_h2yge")
+
+[node name="Wall" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1324815599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.5, 0)
+size = Vector3(0.2, 3, 12)
+material = SubResource("StandardMaterial3D_fkmqu")
+
+[node name="Wall2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=883133767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.5, 0)
+size = Vector3(0.2, 3, 12)
+material = SubResource("StandardMaterial3D_yb4kd")
+
+[node name="Wall3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1516569989]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.5, 6)
+size = Vector3(0.2, 3, 12)
+material = SubResource("StandardMaterial3D_57jbk")
+
+[node name="Wall4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1381956283]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.5, -6)
+size = Vector3(0.2, 3, 12)
+material = SubResource("StandardMaterial3D_5w00u")
+
+[node name="door_cut" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1836780246]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 1.1, 0)
+operation = 2
+size = Vector3(1.5, 2, 1)
+
+[node name="door_cut2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=777679154]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 1.1, 0)
+operation = 2
+size = Vector3(1.5, 2, 1)
+
+[node name="door_cut3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1046996840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, -6)
+operation = 2
+size = Vector3(1.5, 2, 1)
+
+[node name="door_cut4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=626598448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 6)
+operation = 2
+size = Vector3(1.5, 2, 1)
