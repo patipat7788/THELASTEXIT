@@ -4,13 +4,13 @@
 [ext_resource type="PackedScene" uid="uid://cebxwn2axomvp" path="res://main_hall.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://d1yi78s0m6cv5" path="res://Rooms.tscn" id="3_1bvp3"]
 [ext_resource type="FontFile" uid="uid://j01req81gd7v" path="res://front/NotoSansThai-VariableFont_wdth,wght.ttf" id="4_efxa6"]
-[ext_resource type="PackedScene" uid="uid://vsbi4bjwel1t" path="res://Object/psx_hospital_door__low_poly_medical_room_door.glb" id="5_7mycd"]
 [ext_resource type="Script" uid="uid://bti25ijgli4kj" path="res://key.gd" id="6_7mycd"]
 [ext_resource type="Script" uid="uid://dogtts4fbfvyv" path="res://Door_locked.gd" id="7_5vw27"]
 [ext_resource type="Script" uid="uid://vvpmflsepxeg" path="res://nolock_door.gd" id="7_272bh"]
 [ext_resource type="Script" uid="uid://b7mafaj704njm" path="res://Fuse.gd" id="8_5vw27"]
-[ext_resource type="PackedScene" uid="uid://pag2e7lc1xjr" path="res://Object/psx_dining_table.glb" id="9_4c57u"]
-[ext_resource type="PackedScene" uid="uid://bu6hdn8ajq16n" path="res://Object/golden_key_-_psxps1_style_low_poly (1).glb" id="10_efxa6"]
+[ext_resource type="PackedScene" uid="uid://bslwr5o48ifkr" path="res://Object/table.glb" id="9_4c57u"]
+[ext_resource type="PackedScene" uid="uid://cs0rvaw40sagj" path="res://Object/door.glb" id="10_efxa6"]
+[ext_resource type="PackedScene" uid="uid://dvhnwj1bckdl0" path="res://Object/key.glb" id="11_efxa6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ig7tw"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -45,6 +45,9 @@ data = PackedVector3Array(-0.0122, 0.01, -0.0175, 0, 0.01, -0.019399999, 0, 0.01
 
 [node name="Main" type="Node3D" unique_id=943209880]
 
+[node name="Object_Key_room_exit_Sketchfab_model_root_GLTF_SceneRootNode_Key_0_Object_4#StaticBody3D" type="StaticBody3D" parent="." unique_id=1614238944 groups=["Interactable"]]
+script = ExtResource("6_7mycd")
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1308647475]
 environment = SubResource("Environment_h2yge")
 
@@ -69,7 +72,7 @@ target_position = Vector3(0, 0, -2.5)
 shape = SubResource("CapsuleShape3D_m11k1")
 
 [node name="Main_Hall" parent="." unique_id=2082534395 instance=ExtResource("2_h2yge")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01838088, -1.0101247, -0.027515888)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020480156, -1.0028555, -0.027104616)
 
 [node name="Rooms" parent="." unique_id=1539739524 instance=ExtResource("3_1bvp3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011043549, -1.0101247, 9.582391)
@@ -163,13 +166,13 @@ text = "Key x1"
 [node name="Object" type="Node3D" parent="." unique_id=529122535]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9, 0)
 
-[node name="Door" parent="Object" unique_id=310859466 instance=ExtResource("5_7mycd")]
+[node name="Door" parent="Object" unique_id=310859466 instance=ExtResource("10_efxa6")]
 transform = Transform3D(0.80669916, 0, 0, 0, 0.6379368, 0, 0, 0, 1, -0.02555883, -0.100000024, 6)
 
-[node name="Door_0" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(310859466, 480261597) index="0" unique_id=1291050365]
+[node name="Door_0" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(310859466, 990499424) index="0" unique_id=1336225263]
 transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
 
-[node name="Object_4" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+[node name="Object_4" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=1367682652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=629879595 groups=["Interactable"]]
@@ -178,13 +181,13 @@ script = ExtResource("7_272bh")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4/StaticBody3D" unique_id=1310969554]
 shape = SubResource("ConcavePolygonShape3D_5vw27")
 
-[node name="Door2" parent="Object" unique_id=481041176 instance=ExtResource("5_7mycd")]
+[node name="Door2" parent="Object" unique_id=481041176 instance=ExtResource("10_efxa6")]
 transform = Transform3D(-0.80669916, 0, -8.742278e-08, 0, 0.6379368, 0, 7.052388e-08, 0, -1, 0, -0.1, -6)
 
-[node name="Door_0" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(481041176, 480261597) index="0" unique_id=1291050365]
+[node name="Door_0" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(481041176, 990499424) index="0" unique_id=1336225263]
 transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
 
-[node name="Object_4" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+[node name="Object_4" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=1367682652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=1223908833 groups=["Interactable"]]
@@ -193,13 +196,13 @@ script = ExtResource("7_272bh")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Door2/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4/StaticBody3D" unique_id=1606673951]
 shape = SubResource("ConcavePolygonShape3D_5vw27")
 
-[node name="Door3_exit" parent="Object" unique_id=1490627247 instance=ExtResource("5_7mycd")]
+[node name="Door3_exit" parent="Object" unique_id=1490627247 instance=ExtResource("10_efxa6")]
 transform = Transform3D(-3.526194e-08, 0, 1, 0, 0.6379368, 0, -0.80669916, 0, -4.371139e-08, 6, 0, 0)
 
-[node name="Door_0" parent="Object/Door3_exit/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1490627247, 480261597) index="0" unique_id=1291050365]
+[node name="Door_0" parent="Object/Door3_exit/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1490627247, 990499424) index="0" unique_id=1336225263]
 transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
 
-[node name="Object_4" parent="Object/Door3_exit/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+[node name="Object_4" parent="Object/Door3_exit/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=1367682652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Object/Door3_exit/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=216386482 groups=["Interactable"]]
@@ -208,13 +211,13 @@ script = ExtResource("7_5vw27")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Door3_exit/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4/StaticBody3D" unique_id=1563585562]
 shape = SubResource("ConcavePolygonShape3D_5vw27")
 
-[node name="Door4" parent="Object" unique_id=1166884396 instance=ExtResource("5_7mycd")]
+[node name="Door4" parent="Object" unique_id=1166884396 instance=ExtResource("10_efxa6")]
 transform = Transform3D(-3.526194e-08, 0, -1, 0, 0.6379368, 0, 0.80669916, 0, -4.371139e-08, -6, 0, -0.028386772)
 
-[node name="Door_0" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1166884396, 480261597) index="0" unique_id=1291050365]
+[node name="Door_0" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1166884396, 990499424) index="0" unique_id=1336225263]
 transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
 
-[node name="Object_4" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=575665176]
+[node name="Object_4" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode/Door_0" index="0" unique_id=1367682652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.9, 0, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode/Door_0/Object_4" index="0" unique_id=1544384083 groups=["Interactable"]]
@@ -238,18 +241,19 @@ shape = SubResource("ConcavePolygonShape3D_kek77")
 [node name="table" parent="Object" unique_id=110038396 instance=ExtResource("9_4c57u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.799268, -0.100000024, -5.380018)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Object/table/Sketchfab_model/eff7895549b04fc08e5b94e6a962fe53_fbx/RootNode/Table/Table_M_Wood_0" parent_id_path=PackedInt32Array(110038396, 1350276995) index="0" unique_id=1388639592]
+[node name="StaticBody3D" type="StaticBody3D" parent="Object/table/Sketchfab_model/eff7895549b04fc08e5b94e6a962fe53_fbx/RootNode/Table/Table_M_Wood_0" parent_id_path=PackedInt32Array(110038396, 1613997485) index="0" unique_id=1388639592]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Object/table/Sketchfab_model/eff7895549b04fc08e5b94e6a962fe53_fbx/RootNode/Table/Table_M_Wood_0/StaticBody3D" unique_id=501130353]
 shape = SubResource("ConcavePolygonShape3D_dg77c")
 
-[node name="Key_room_exit" parent="Object" unique_id=26267834 instance=ExtResource("10_efxa6")]
-transform = Transform3D(1.75, 0, 0, 0, 1.75, 0, 0, 0, 1.75, 4.6292, 0.5254128, -5.1696796)
+[node name="Key_exit_room" parent="Object" unique_id=463811504 instance=ExtResource("11_efxa6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3828526, 0.90081716, -4.5021706)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Object/Key_room_exit/Sketchfab_model/root/GLTF_SceneRootNode/Key_0/Object_4" parent_id_path=PackedInt32Array(26267834, 387215329) index="0" unique_id=1614238944 groups=["Interactable"]]
+[node name="StaticBody3D" type="StaticBody3D" parent="Object/Key_exit_room/Sketchfab_model/root/GLTF_SceneRootNode/Key_0/Object_4" parent_id_path=PackedInt32Array(463811504, 1014448513) index="0" unique_id=2097370278 node_paths=PackedStringArray("key") groups=["Interactable"]]
 script = ExtResource("6_7mycd")
+key = NodePath("../../../../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Key_room_exit/Sketchfab_model/root/GLTF_SceneRootNode/Key_0/Object_4/StaticBody3D" unique_id=1310444048]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Object/Key_exit_room/Sketchfab_model/root/GLTF_SceneRootNode/Key_0/Object_4/StaticBody3D" unique_id=1350517788]
 shape = SubResource("ConcavePolygonShape3D_ycdy4")
 
 [editable path="Rooms"]
@@ -261,4 +265,4 @@ shape = SubResource("ConcavePolygonShape3D_ycdy4")
 [editable path="Object/Door3_exit"]
 [editable path="Object/Door4"]
 [editable path="Object/table"]
-[editable path="Object/Key_room_exit"]
+[editable path="Object/Key_exit_room"]

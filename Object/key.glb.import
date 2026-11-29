@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://pag2e7lc1xjr"
-path="res://.godot/imported/psx_dining_table.glb-46507209731fcccfb7553a263a638efa.scn"
+uid="uid://dvhnwj1bckdl0"
+path="res://.godot/imported/key.glb-d0dff62d7278c648ce3dc5040972d608.scn"
 
 [deps]
 
-source_file="res://Object/psx_dining_table.glb"
-dest_files=["res://.godot/imported/psx_dining_table.glb-46507209731fcccfb7553a263a638efa.scn"]
+source_file="res://Object/key.glb"
+dest_files=["res://.godot/imported/key.glb-d0dff62d7278c648ce3dc5040972d608.scn"]
 
 [params]
 

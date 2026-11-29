@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bu6hdn8ajq16n"
-path="res://.godot/imported/golden_key_-_psxps1_style_low_poly (1).glb-5f6e305236725aa0e1c0226673a33bcc.scn"
+uid="uid://bslwr5o48ifkr"
+path="res://.godot/imported/table.glb-6c5533d8fcea0c8857f0341d6e9cde46.scn"
 
 [deps]
 
-source_file="res://Object/golden_key_-_psxps1_style_low_poly (1).glb"
-dest_files=["res://.godot/imported/golden_key_-_psxps1_style_low_poly (1).glb-5f6e305236725aa0e1c0226673a33bcc.scn"]
+source_file="res://Object/table.glb"
+dest_files=["res://.godot/imported/table.glb-6c5533d8fcea0c8857f0341d6e9cde46.scn"]
 
 [params]
 

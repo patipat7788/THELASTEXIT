@@ -2,7 +2,9 @@ extends StaticBody3D
 
 
 
-@onready var key: Node3D = $"../../../../../.."
+
+
+@export var key: Node3D
 
 
 func get_interaction_text(player):

@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://vsbi4bjwel1t"
-path="res://.godot/imported/psx_hospital_door__low_poly_medical_room_door.glb-00880253e700bc187a0f3116b2018406.scn"
+uid="uid://b5y4mys8l4h6v"
+path="res://.godot/imported/electrical_panel.glb-e2fa08de627dee89b4970c9d40ffb60d.scn"
 
 [deps]
 
-source_file="res://Object/psx_hospital_door__low_poly_medical_room_door.glb"
-dest_files=["res://.godot/imported/psx_hospital_door__low_poly_medical_room_door.glb-00880253e700bc187a0f3116b2018406.scn"]
+source_file="res://Object/electrical_panel.glb"
+dest_files=["res://.godot/imported/electrical_panel.glb-e2fa08de627dee89b4970c9d40ffb60d.scn"]
 
 [params]
 

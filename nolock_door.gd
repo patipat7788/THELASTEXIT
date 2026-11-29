@@ -5,6 +5,8 @@ extends StaticBody3D
 
 @onready var pivot: Node3D = $"../.."
 
+
+
 var is_open: bool = false
 var is_animating: bool = false
 
