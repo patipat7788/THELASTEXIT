@@ -1,0 +1,23 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1795949221
+door.gd::GDScript::2593099767747309769::1795841894::0::1::::<>Node3D<><>0<>0<><>::
+door.tscn::PackedScene::6101110620294193364::1795845495::0::1::::<><><>0<>0<><>::uid://cx0g4t43w4aeg::::res://texture/door_old_01.jpg
+Door_locked.gd::GDScript::8155480671931236785::1795885189::0::1::::<>StaticBody3D<><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1795948215::0::1::::<><><>0<>0<><>::
+Fuse.gd::GDScript::4657245157520116010::1795855232::0::1::::<>StaticBody3D<><>0<>0<><>::
+icon.svg::CompressedTexture2D::6520096214735137728::1795775851::1795949098::1::::<><><>0<>0<>225db240252baedf60f32d9b623cc1c7<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+key.gd::GDScript::3738217101847737409::1795857036::0::1::::<>StaticBody3D<><>0<>0<><>::
+main.tscn::PackedScene::6883224246062459077::1795948190::0::1::::<><><>0<>0<><>::uid://t6f6prnsk66g::::res://player.gd<>uid://cebxwn2axomvp::::res://main_hall.tscn<>uid://d1yi78s0m6cv5::::res://Rooms.tscn<>uid://j01req81gd7v::::res://front/NotoSansThai-VariableFont_wdth,wght.ttf<>uid://vsbi4bjwel1t::::res://Object/psx_hospital_door__low_poly_medical_room_door.glb<>uid://bti25ijgli4kj::::res://key.gd<>uid://dogtts4fbfvyv::::res://Door_locked.gd<>uid://vvpmflsepxeg::::res://nolock_door.gd<>uid://b7mafaj704njm::::res://Fuse.gd<>uid://pag2e7lc1xjr::::res://Object/psx_dining_table.glb<>uid://bu6hdn8ajq16n::::res://Object/golden_key_-_psxps1_style_low_poly (1).glb
+main_hall.tscn::PackedScene::5057097622536499497::1795831804::0::1::::<><><>0<>0<><>::uid://bphicjunxch2y::::res://texture/Horror_Floor_14-128x128.png<>uid://c2x6drek0r73o::::res://texture/Horror_Wall_09-128x128.png
+nolock_door.gd::GDScript::1518250114085689634::1795854460::0::1::::<>StaticBody3D<><>0<>0<><>::
+object.gd::GDScript::486398436441476339::1795830154::0::1::::<>Node3D<><>0<>0<><>::
+player.gd::GDScript::1397943498800424176::1795885608::0::1::::<>CharacterBody3D<><>0<>0<><>::
+Rooms.tscn::PackedScene::9034261695342845512::1795778879::0::1::::<><><>0<>0<><>::
+static_body_3d.gd::GDScript::7548451275041072171::1795850863::0::1::::<>StaticBody3D<><>0<>0<><>::
+::res://front/::1795949098
+NotoSansThai-VariableFont_wdth,wght.ttf::FontFile::684918273246722513::1795948118::1795949098::1::::<><><>0<>0<>a4e7672240375916688534de009409d9<>res://.godot/imported/NotoSansThai-VariableFont_wdth,wght.ttf-6543b9de503bb2d262d646d4900aef40.fontdata::
+::res://Object/::1795949212
+::res://texture/::1795949122
+door_old_01.jpg::CompressedTexture2D::6439211348937994134::1795830894::1795949122::1::::<><><>0<>0<>968498da7583b4e1e423610d4b62f565<>res://.godot/imported/door_old_01.jpg-02c7016e2c84a9b1a6c63d5cbc330439.s3tc.ctex::
+Horror_Floor_14-128x128.png::CompressedTexture2D::3454193794299670250::1795778013::1795949122::1::::<><><>0<>0<>fddc23d183adc58bd595b5f0fcbe9d35<>res://.godot/imported/Horror_Floor_14-128x128.png-7195b702c32c9bcece294249bf49b474.s3tc.ctex::
+Horror_Wall_09-128x128.png::CompressedTexture2D::6717309317678565278::1795778707::1795949122::1::::<><><>0<>0<>8dea3ed4ecf7315c109d813f815c6436<>res://.godot/imported/Horror_Wall_09-128x128.png-b07326836afd2bd93f6174d0b72f2318.s3tc.ctex::

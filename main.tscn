@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://t6f6prnsk66g" path="res://player.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://cebxwn2axomvp" path="res://main_hall.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://d1yi78s0m6cv5" path="res://Rooms.tscn" id="3_1bvp3"]
+[ext_resource type="FontFile" uid="uid://j01req81gd7v" path="res://front/NotoSansThai-VariableFont_wdth,wght.ttf" id="4_efxa6"]
 [ext_resource type="PackedScene" uid="uid://vsbi4bjwel1t" path="res://Object/psx_hospital_door__low_poly_medical_room_door.glb" id="5_7mycd"]
 [ext_resource type="Script" uid="uid://bti25ijgli4kj" path="res://key.gd" id="6_7mycd"]
 [ext_resource type="Script" uid="uid://dogtts4fbfvyv" path="res://Door_locked.gd" id="7_5vw27"]
@@ -68,10 +69,10 @@ target_position = Vector3(0, 0, -2.5)
 shape = SubResource("CapsuleShape3D_m11k1")
 
 [node name="Main_Hall" parent="." unique_id=2082534395 instance=ExtResource("2_h2yge")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007337332, -1, -0.009906769)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01838088, -1.0101247, -0.027515888)
 
 [node name="Rooms" parent="." unique_id=1539739524 instance=ExtResource("3_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 9.6)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011043549, -1.0101247, 9.582391)
 
 [node name="Door_cut" type="CSGBox3D" parent="Rooms/CSGCombiner3D" parent_id_path=PackedInt32Array(1539739524, 1200833372) index="5" unique_id=1752705379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, -3.5)
@@ -79,7 +80,7 @@ operation = 2
 size = Vector3(1.5, 2, 1)
 
 [node name="Rooms2" parent="." unique_id=717872383 instance=ExtResource("3_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -9.6)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011043549, -1.0101247, -9.61761)
 
 [node name="Door_cut2" type="CSGBox3D" parent="Rooms2/CSGCombiner3D" parent_id_path=PackedInt32Array(717872383, 1200833372) index="5" unique_id=464624044]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 3.5)
@@ -87,7 +88,7 @@ operation = 2
 size = Vector3(1.5, 2, 1)
 
 [node name="Rooms3_exit" parent="." unique_id=628476195 instance=ExtResource("3_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.1, -1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.088957, -1.0101247, -0.01760912)
 
 [node name="Door_cut3" type="CSGBox3D" parent="Rooms3_exit/CSGCombiner3D" parent_id_path=PackedInt32Array(628476195, 1200833372) index="5" unique_id=1086088819]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5, 1.1, 0)
@@ -95,7 +96,7 @@ operation = 2
 size = Vector3(1.5, 2, 1)
 
 [node name="Rooms4" parent="." unique_id=606032443 instance=ExtResource("3_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.1, -1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.111044, -1.0101247, -0.01760912)
 
 [node name="Door_cut4" type="CSGBox3D" parent="Rooms4/CSGCombiner3D" parent_id_path=PackedInt32Array(606032443, 1200833372) index="5" unique_id=1757571717]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 1.1, 0)
@@ -103,6 +104,7 @@ operation = 2
 size = Vector3(1.5, 2, 1)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=247591394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011043549, -0.010124743, -0.01760912)
 omni_range = 2.278
 omni_attenuation = -1.593
 
@@ -121,6 +123,7 @@ offset_right = 37.0
 offset_bottom = -129.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_efxa6")
 
 [node name="เป้ากลางจอ" type="Label" parent="HUD" unique_id=658365898]
 anchors_preset = 8
@@ -134,8 +137,10 @@ offset_right = 20.0
 offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_efxa6")
 text = "⊙"
 horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="HasFuse" type="Label" parent="HUD" unique_id=1180810594]
 visible = false
@@ -143,6 +148,7 @@ offset_left = 47.0
 offset_top = 92.0
 offset_right = 87.0
 offset_bottom = 115.0
+theme_override_fonts/font = ExtResource("4_efxa6")
 text = "Fuse x1"
 
 [node name="HasKey" type="Label" parent="HUD" unique_id=1861501635]
@@ -151,13 +157,14 @@ offset_left = 47.0
 offset_top = 123.0
 offset_right = 87.0
 offset_bottom = 146.0
+theme_override_fonts/font = ExtResource("4_efxa6")
 text = "Key x1"
 
 [node name="Object" type="Node3D" parent="." unique_id=529122535]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9, 0)
 
 [node name="Door" parent="Object" unique_id=310859466 instance=ExtResource("5_7mycd")]
-transform = Transform3D(0.80669916, 0, 0, 0, 0.6379368, 0, 0, 0, 1, 0, -0.100000024, 6)
+transform = Transform3D(0.80669916, 0, 0, 0, 0.6379368, 0, 0, 0, 1, -0.02555883, -0.100000024, 6)
 
 [node name="Door_0" parent="Object/Door/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(310859466, 480261597) index="0" unique_id=1291050365]
 transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)
@@ -202,7 +209,7 @@ script = ExtResource("7_5vw27")
 shape = SubResource("ConcavePolygonShape3D_5vw27")
 
 [node name="Door4" parent="Object" unique_id=1166884396 instance=ExtResource("5_7mycd")]
-transform = Transform3D(-3.526194e-08, 0, -1, 0, 0.6379368, 0, 0.80669916, 0, -4.371139e-08, -6, 0, 0)
+transform = Transform3D(-3.526194e-08, 0, -1, 0, 0.6379368, 0, 0.80669916, 0, -4.371139e-08, -6, 0, -0.028386772)
 
 [node name="Door_0" parent="Object/Door4/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1166884396, 480261597) index="0" unique_id=1291050365]
 transform = Transform3D(1, 0, 0, 0, 1.2623132, 0, 0, 0, 0.035072874, 0.9, 0.0070000887, 0)

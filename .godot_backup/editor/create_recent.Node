@@ -1,0 +1,12 @@
+Label
+MeshInstance3D
+StaticBody3D
+Node3D
+CSGBox3D
+CSGCombiner3D
+CanvasLayer
+RayCast3D
+OmniLight3D
+CollisionShape3D
+Camera3D
+CharacterBody3D
