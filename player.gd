@@ -48,7 +48,7 @@ var is_sprinting: bool = false
 @export var walk_bob_frequency: float = 5.0
 @export var walk_bob_amplitude: float = 0.025
 @export var sprint_bob_amplitude: float = 0.045
-
+@export var mainlight_room : OmniLight3D
 var camera_base_position: Vector3
 var camera_rotation_x: float = 0.0
 var bob_time: float = 0.0
@@ -62,6 +62,8 @@ var is_showing_message := false
 var current_target = null
 var has_key= false
 var has_Fuse = false
+var mainlight = false
+var isRun = false
 # =========================
 # READY
 # =========================
@@ -96,7 +98,9 @@ func show_message(message: String):
 	await get_tree().create_timer(4.0).timeout
 	is_showing_message = false
 
-
+func lightmain():
+	if not mainlight:
+		mainlight_room.visible = false
 func update_interaction():
 	if is_showing_message:
 		return
@@ -178,7 +182,7 @@ func _physics_process(delta):
 	handle_movement(delta)
 	handle_stamina(delta)
 	move_and_slide()
-
+	lightmain()
 
 # =========================
 # GRAVITY
